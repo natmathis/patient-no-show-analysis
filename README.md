@@ -32,3 +32,6 @@ Simulated dataset of 1,000 appointments including:
 
 ## Outcome
 Demonstrated how data analysis can support operational decisions in healthcare (e.g., targeted reminders, scheduling optimization).
+
+## Data Source
+This dataset was synthetically generated using Python to simulate real-world patient appointment behavior.
